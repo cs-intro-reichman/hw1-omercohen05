@@ -1,3 +1,16 @@
+/*
+
+feedback:
+
+Great Work
+
+Yam
+
+*/
+
+
+
+
 // Generates three integer random numbers in a given range,
 // and prints them in increasing order.
 public class Ascend {
@@ -17,3 +30,4 @@ public class Ascend {
 		System.out.println(min + " " + middle + " " + max);
 	}
 }
+
